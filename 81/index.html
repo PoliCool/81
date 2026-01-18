@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notowania</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jQuery (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<h2>Notowania giełdowe</h2>
+
+<p>Ostatnia aktualizacja: <span id="czas">-</span></p>
+<p id="err"></p>
+
+<table border="1" cellpadding="8">
+  <thead>
+  <tr>
+    <th>Firma</th>
+    <th>Kurs</th>
+    <th>Zmiana</th>
+  </tr>
+  </thead>
+  <tbody id="tabela">
+  <!-- JS -->
+  </tbody>
+</table>
+
+<hr>
+
+<h3>News (rotator):</h3>
+<div id="newsAktualny">-</div>
+
+<h4>Ostatnie 3 newsy:</h4>
+<ol id="newsLista"></ol>
+
+<script src="script.js"></script>
+</body>
+</html>

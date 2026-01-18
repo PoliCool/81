@@ -1,0 +1,6 @@
+body { font-family: Arial; }
+#err { color: red; font-weight: bold; }
+
+.up { color: green; font-weight: bold; }
+.down { color: red; font-weight: bold; }
+.same { color: gray; font-weight: bold; }
